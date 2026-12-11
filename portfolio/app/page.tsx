@@ -46,9 +46,9 @@ const projects = [
     github: 'https://github.com/',
   },
   {
-    title: 'GKE developer platform',
+    title: 'CICD Pipeline administration',
     description:
-      'A Kubernetes platform on GKE with GitOps deployments through Argo CD and preview environments for every pull request.',
+      'A CICD Pipeline creation and monitoring using GitLab or GitHub Actions.',
     github: 'https://github.com/',
   },
   {
